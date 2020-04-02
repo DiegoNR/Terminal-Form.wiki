@@ -1,0 +1,1 @@
+This project is in development and if you want to contribute with your help I would be grateful, I'm learning to code so if you see something that could be better, tell me.
